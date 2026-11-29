@@ -1,0 +1,17 @@
+[project]
+name = "nano-ijepa-training"
+version = "0.1.0"
+description = "Trains and exports the nano I-JEPA that jepa-viz renders"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.4", "numpy>=1.26", "pillow>=10"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

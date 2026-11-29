@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>JEPA, cell by cell</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23090c13'/><rect x='2' y='2' width='5' height='5' fill='%232ee6c8'/><rect x='9' y='2' width='5' height='5' fill='%23ffc53d'/><rect x='2' y='9' width='12' height='5' fill='%23c98bff'/></svg>" />
+  </head>
+  <body>
+    <div id="app">
+      <aside id="sidebar">
+        <header>
+          <h1>JEPA, cell by cell</h1>
+          <p id="tagline">A nano I-JEPA running in your browser</p>
+          <div id="modes" role="tablist" aria-label="What to show">
+            <button role="tab" data-mode="train" title="One training step: forward pass, backward pass, updates">Training</button>
+            <button role="tab" data-mode="infer" title="The trained encoder in use, read by a linear probe">Inference</button>
+          </div>
+        </header>
+        <article id="story">
+          <div id="step-count"></div>
+          <h2 id="step-title"></h2>
+          <div id="step-body"></div>
+        </article>
+        <nav id="steps">
+          <button id="prev" title="Previous step (←)" aria-label="Previous step">←</button>
+          <ol id="dots"></ol>
+          <button id="next" title="Next step (→)" aria-label="Next step">→</button>
+        </nav>
+      </aside>
+      <main id="stage">
+        <div id="canvas"></div>
+        <section id="inputs" aria-label="Input"></section>
+        <div id="legend">
+          <span class="only-train"><i class="sw context"></i>context encoder</span>
+          <span class="only-train"><i class="sw target"></i>target encoder</span>
+          <span class="only-infer"><i class="sw target"></i>encoder</span>
+          <span class="only-train"><i class="sw predictor"></i>predictor</span>
+          <span><i class="sw weight"></i>weights</span>
+          <span class="only-train"><i class="sw gradient"></i>gradient, change</span>
+          <span class="only-infer"><i class="sw output"></i>probe output</span>
+          <span class="keys">drag: pan · right-drag: rotate · scroll: zoom</span>
+        </div>
+        <div id="tooltip" hidden></div>
+        <div id="loading">Loading the model…</div>
+      </main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
