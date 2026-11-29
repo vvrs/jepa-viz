@@ -23,6 +23,7 @@ A chat is never a source. Before a session ends, move anything worth keeping int
 ## Layout
 
 - `run.sh`: serves the visualization on localhost. `./run.sh --help` lists the options.
+- `.github/workflows/pages.yml`: on every push to `main` that touches the site, type-checks, tests, builds and publishes to GitHub Pages.
 - `src/model/`: the nano I-JEPA in TypeScript. `jepa.ts` is the forward pass and returns a trace; `backward.ts` is the backward pass; `train.ts` takes training steps in the browser; `inference.ts` runs the encoder and linear probe; `masking.ts` samples masks; `weights.ts` loads `public/model/`.
 - `src/scene/`: the picture. `layout.ts` turns a trace into blocks, arrows and headings (pure data), one layout per mode; `overlay.ts` repaints a layout with gradients or weight changes; `view.ts` and `blockMaterial.ts` draw them with three.js; `colors.ts` owns the palette.
 - `src/walkthrough/steps.ts`: both walkthroughs' text, focus, display and camera framing, one entry per step.
