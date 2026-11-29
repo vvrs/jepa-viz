@@ -8,3 +8,6 @@ __pycache__/
 build/
 node_modules/
 dist/
+
+# Local hand-off notes between sessions. Not shared.
+session-records/
