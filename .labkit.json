@@ -1,0 +1,47 @@
+{
+  "kit_version": "5de8b62",
+  "profiles": [],
+  "skills": {
+    "ask-matt": "48b846145409308d",
+    "code-review": "9f0f0804942d9f38",
+    "codebase-design": "075abfd7fa871684",
+    "diagnosing-bugs": "b0667089ab3091f5",
+    "domain-modeling": "45bcb33893d56d32",
+    "grill-me": "5b4520889dc0f15a",
+    "grill-with-docs": "185ec7d02d9cf70b",
+    "grilling": "0defb04508d58e6c",
+    "handoff": "bb4ca9c735c04f4a",
+    "implement": "5fc98698bd340fdc",
+    "implement-spec": "833ea987f8390eac",
+    "improve-codebase-architecture": "c46b7a4c94672023",
+    "pr": "628856b8d3994875",
+    "prototype": "aa9e372c381ddadd",
+    "research": "b47185ea82103760",
+    "retro": "1b77b591bb8a9cf9",
+    "session-begin": "6f0b535b0785c194",
+    "session-end": "1bdaa1a5fb950ea7",
+    "setup-matt-pocock-skills": "29c9df2076002ba2",
+    "tdd": "d87f5e13e1236181",
+    "teach": "c994a3e8d51cdf03",
+    "to-questionnaire": "c4a55e76bdde4d02",
+    "to-spec": "c926024c7048ddb6",
+    "to-tickets": "9cb8f3568e500350",
+    "triage": "7b1c1b32770985cd",
+    "wait-what": "a6dabb5cb25f83c4",
+    "wayfinder": "0504300d028e59c0",
+    "wizard": "269663682c44067b",
+    "writing-for-agents": "b45162299d9aa78b"
+  },
+  "sources": {
+    "adhd": "1ecea1993b7fce257ffbd686c070948b5e07eda6",
+    "lavish": "2b32b92ec8e8fcfb7069af3e1a89c0cabc3bf9aa",
+    "mattpocock": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+    "vercel": "57217cf86ba38148a57af9e90d14a4c049558330"
+  },
+  "tools": [
+    "claude",
+    "codex",
+    "cursor",
+    "antigravity"
+  ]
+}

@@ -1,0 +1,8 @@
+# Per-machine agent state. Shared context lives in tracked files.
+.claude/settings.local.json
+CLAUDE.local.md
+.cursor/
+.env
+.venv/
+__pycache__/
+build/
