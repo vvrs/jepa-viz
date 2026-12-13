@@ -14,7 +14,7 @@ Each fact has one home. Write it there and point to it from everywhere else.
 
 - Vocabulary: `CONTEXT.md`
 - Decisions and their reasons: `docs/adr/`
-- Work in flight (specs, tickets, session records, handoffs): `.scratch/`
+- Work in flight: specs and tickets are GitHub issues; session records and handoffs are in `.scratch/`
 - How things build and run: the code, its build files, and its `--help`. A doc that restates them is a cache. Delete it when it goes stale.
 - Skills: `.agents/skills/`
 
@@ -40,7 +40,7 @@ Begin each session with `/session-begin` and end it with `/session-end`. They ke
 
 ### Issue tracker
 
-Issues, specs, and handoffs live as markdown files under `.scratch/`. See `docs/agents/issue-tracker.md`.
+Issues and specs are GitHub issues on vvrs/jepa-viz, worked with `gh`. Session records and handoffs stay in `.scratch/`. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
